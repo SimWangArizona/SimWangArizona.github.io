@@ -20,6 +20,7 @@ Prior to joining UA, I earned my M.S. from
 🤝 **I’m on the job market and open to industry opportunities in AI Infra. Please feel free to reach out!**
 
 # 🔥 News
+- *2026.12*: &nbsp; One paper **SnapCache: Accelerating Flow Matching via Trajectory Pruning and Compensation** is accepted at **ICLR 2027** !
 - *2026.12*: &nbsp; One paper **TASQ: Temporal-Adaptive Bit Sparsification Quantization for Diffusion Models** is accepted at **AAAI 2027** !
 - *2026.09*: &nbsp;🎉🎉 One paper **MoBiQuant: Mixture-of-Bits Quantization for Token-Adaptive Any-Precision LLM** is accepted at **Neurips 2026** ! See you in Atlanta !
 - *2026.07*: &nbsp;🎉🎉 One paper **Quantization-Robust Unlearning through the Lens of Retain-Forget Loss Landscapes Interaction** is accepted at **COLM 2026**! We extend the idea of <a href="https://proceedings.mlr.press/v280/wang25d.html" target="_blank">NPFT</a> to ML unlearning !
